@@ -1,0 +1,62 @@
+# mmpkg - A Collection of scripts for mudlet, for use in Materia Magica
+
+## Below you'll find mostly-up-to-date info on available commands and aliases.
+
+### Available mapper commands:
+**mapper help** will show you, in-game, all available commands.
+
+**mapper sign** this will run you to the nearest roadsign. It works from any mapped room in the game.
+
+**mapper goto** this command allows you to input either a room number, or a partial room name, and will in the case of the former, just run you to the room number specified, or in the case of the latter, run you to the closest room to match the partial room name.
+
+**mapper path** will show you a printout of the exits needed to get to the room number, as well as highlight the path in the mapper.
+
+**mapper find** this is to be used to find rooms in your current zone with specific flags or features, all room flags are supported (safe, high-regen, low-regen, etc) as well as shop, trainer, sign.
+
+**mapper where** this can be used to locate rooms where the room name matches the provided option. example: (mapper where audience) will return all rooms with the word audience in the name. This can also be configured to only show rooms in your current area.
+
+**mapper stop** stops any active speedwalks
+
+**mapper clear** clears all highlighted rooms.
+
+**mapper update** this will download and install the latest available maps. This WILL overwrite any areas you may have mapped, as well as any customization you may have done to your local map's layout. Use with care!
+
+**mapper shop** Toggles the current room as a shop. If it's not known as a shop, it's set to one, if it is, then it's set to not a shop any more. This is used in conjunction with mapper find shop to list shops in your area. If you find a shop that isn't listed, you can use this command to fix it.
+
+**mappper trainer** This does the same as the above command, but for trainers.
+
+**Please note that rooms can be set to both shop and trainer, and the room color will be whichever was set last. Also, PK and Safe room colors will always override shop and trainer colors.**
+
+### In addition to the mapper command, there is also mmpkg, which shows/controls configurations. This will (hopefully) be converted into an actual configuration window at some point.
+**mmpkg** by itself will show the current configuration
+
+**mmpkg config** needs to have the following added: "fontsize (number)" or "timestamps" or "tabs" or "localonly"
+
+**mmpkg config localonly** this toggles whether or not mapper where should show ALL rooms, or just rooms in your area.
+
+**mmpkg config timestamps** toggles timestamps on/off in the Captures window
+
+**mmpkg config fontsize 12** will set the fontsize, in both the main window, and the capture window to 12. You can substitute any number here.
+
+**mmpkg config tabs** feature will have to wait until we have a configuration screen, but is planned to allow enabling/disabling of tabs in the Captures window.
+
+### There are also the following aliases set up:
+**runeqm** speedwalk to Lord Agrippa in Runic Castle.\n
+
+**sigqm** same for Lord Vendredi in Sigil.\n
+
+**nrqm** Lord Vashir in New Rigel.\n
+
+**xavqm** Lady Undya in Xaventry.
+
+**tellqm** Lord Telleri in Tellerium.
+
+**temqm** Lady Templeton in Templeton.
+
+**These speedwalk aliases will work from virtually anywhere in the game world as long as you can reach the room via roads**
+
+### Finally, there's a special alias:
+**repos** This alias can be used to reposition, visually, rooms in your map. repos n will find the room to the north of your current location, and move it directly north of your room. same for all the other directions. Keep in mind that this can seriously mangle visual maps in areas where rooms arent necessarily where they appear to be: Example, the lake on Irda Isle, where some rooms are just randomly linked to rooms and even back to themselves.
+
+
+Enjoy!
