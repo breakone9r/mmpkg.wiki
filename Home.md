@@ -23,14 +23,16 @@
 
 **mapper shop** Toggles the current room as a shop. If it's not known as a shop, it's set to one, if it is, then it's set to not a shop any more. This is used in conjunction with mapper find shop to list shops in your area. If you find a shop that isn't listed, you can use this command to fix it.
 
-**mappper trainer** This does the same as the above command, but for trainers.
+**mapper trainer** This does the same as the above command, but for trainers.
 
 **Please note that rooms can be set to both shop and trainer, and the room color will be whichever was set last. Also, PK and Safe room colors will always override shop and trainer colors.**
 
 ### In addition to the mapper command, there is also mmpkg, which shows/controls configurations. This will (hopefully) be converted into an actual configuration window at some point.
-**mmpkg** by itself will show the current configuration
+**mmpkg** by itself will give you a help screen.
 
-**mmpkg config** needs to have the following added: "fontsize (number)" or "timestamps" or "tabs" or "localonly"
+**mmpkg pages** will show the pages window if you've closed it.
+
+**mmpkg config** by itself will show the current configuration.
 
 **mmpkg config localonly** this toggles whether or not mapper where should show ALL rooms, or just rooms in your area.
 
