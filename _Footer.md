@@ -1,3 +1,5 @@
+Thanks to Ruthgul, and other developers of the Mushclient package for Materia Magica, for providing ideas and/or example code to implement similar things in the mudlet package!
+
 Tabbed Chat bits provided by EMCO library, by demonnic: [EMCO](https://github.com/demonnic/EMCO)
 
 iGauges are courtesy of demonnic as well: [iGauges](https://github.com/demonnic/iGauges)
