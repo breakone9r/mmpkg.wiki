@@ -5,3 +5,5 @@ iGauges are courtesy of demonnic as well: [iGauges](https://github.com/demonnic/
 Also used is CSS manager from Vadi, and bits and pieces of Akaya's UI template.
 
 [CSSMan](http://forums.mudlet.org/viewtopic.php?f=6&t=3502&p=17268&hilit=CSSMan#p17264) [Akaya's UI Template](https://forums.mudlet.org/viewtopic.php?t=4098)
+
+Massive thank yous to these, and many other people in the Mudlet discord #help channel for helping make this entire package a reality!
