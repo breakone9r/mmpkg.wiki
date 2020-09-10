@@ -1,5 +1,13 @@
 # mmpkg - A Collection of scripts for mudlet, for use in Materia Magica
 
+## Screenshots:
+How it looks inside:
+![](https://github.com/breakone9r/mmpkg/raw/master/Screenshot1.png)
+
+How it looks outside:
+![](https://github.com/breakone9r/mmpkg/raw/master/Screenshot2.png)
+
+
 ## Below you'll find mostly-up-to-date info on available commands and aliases.
 
 ### Available mapper commands:
