@@ -38,6 +38,8 @@ How it looks outside:
 ### In addition to the mapper command, there is also mmpkg, which shows/controls configurations. This will (hopefully) be converted into an actual configuration window at some point.
 **mmpkg** by itself will give you a help screen.
 
+**mmpkg update** will install (if not installed) the updater package, and then check for, and install the latest version.
+
 **mmpkg pages** will show the pages window if you've closed it.
 
 **mmpkg config** by itself will show the current configuration.
