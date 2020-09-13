@@ -45,11 +45,11 @@ How it looks outside:
 **mmpkg config** brings up a configuration screen.
 
 ### There are also the following aliases set up:
-**runeqm** speedwalk to Lord Agrippa in Runic Castle.\n
+**runeqm** speedwalk to Lord Agrippa in Runic Castle.
 
-**sigqm** same for Lord Vendredi in Sigil.\n
+**sigqm** same for Lord Vendredi in Sigil.
 
-**nrqm** Lord Vashir in New Rigel.\n
+**nrqm** Lord Vashir in New Rigel.
 
 **xavqm** Lady Undya in Xaventry.
 
