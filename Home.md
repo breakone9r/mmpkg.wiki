@@ -42,15 +42,7 @@ How it looks outside:
 
 **mmpkg pages** will show the pages window if you've closed it.
 
-**mmpkg config** by itself will show the current configuration.
-
-**mmpkg config localonly** this toggles whether or not mapper where should show ALL rooms, or just rooms in your area.
-
-**mmpkg config timestamps** toggles timestamps on/off in the Captures window
-
-**mmpkg config fontsize 12** will set the fontsize, in both the main window, and the capture window to 12. You can substitute any number here.
-
-**mmpkg config tabs** feature will have to wait until we have a configuration screen, but is planned to allow enabling/disabling of tabs in the Captures window.
+**mmpkg config** brings up a configuration screen.
 
 ### There are also the following aliases set up:
 **runeqm** speedwalk to Lord Agrippa in Runic Castle.\n
@@ -64,6 +56,8 @@ How it looks outside:
 **tellqm** Lord Telleri in Tellerium.
 
 **temqm** Lady Templeton in Templeton.
+
+**keepqm** Lord Maldra in Maldra's Keep.
 
 **These speedwalk aliases will work from virtually anywhere in the game world as long as you can reach the room via roads**
 
