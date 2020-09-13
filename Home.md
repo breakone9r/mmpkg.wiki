@@ -64,5 +64,17 @@ How it looks outside:
 ### Finally, there's a special alias:
 **repos** This alias can be used to reposition, visually, rooms in your map. repos n will find the room to the north of your current location, and move it directly north of your room. same for all the other directions. Keep in mind that this can seriously mangle visual maps in areas where rooms arent necessarily where they appear to be: Example, the lake on Irda Isle, where some rooms are just randomly linked to rooms and even back to themselves.
 
+### Other options include, settable via the mmpkg config window:
+**timestamps** can be turned on/off for the chat window
+
+**tabs** can be enabled/disabled for the chat window
+
+**mapper where** can be set to only show rooms in your current zone
+
+**chat logging** can be turned on/off
+
+**Linkify** Will turn almost any web address mentions into a clickable website.
+
+**Scan Helper** Hides all empty scan returns, as well as turning it from "A brief walk" etc into an actual number of rooms away.
 
 Enjoy!
