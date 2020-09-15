@@ -1,4 +1,4 @@
-Download the latest release: [v. 1.1.2](https://github.com/breakone9r/mmpkg/raw/master/mmpkg-1.1.2.mpackage)
+Download the latest [package](https://github.com/breakone9r/mmpkg/releases/latest)
 
 Useful [mapper commands](https://github.com/breakone9r/mmpkg/wiki#available-mapper-commands)
 
