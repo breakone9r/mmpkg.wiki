@@ -6,4 +6,4 @@ Useful [mmpkg commands](https://github.com/breakone9r/mmpkg/wiki#in-addition-to-
 
 Useful [aliases](https://github.com/breakone9r/mmpkg/wiki#there-are-also-the-following-aliases-set-up)
 
-[Technical Info/Developer/Events/etc] (https://github.com/breakone9r/mmpkg/wiki/Dev-Info)
+[Technical Info/Developer/Events/etc](https://github.com/breakone9r/mmpkg/wiki/Dev-Info)
