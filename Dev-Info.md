@@ -42,7 +42,7 @@ In addition to these events, as stated above, are numerous other mudlet events. 
 
 **mmpkg.previousRoom** is a table that returns some useful info about the room you just left. ID is the room#, Area is, well, the area it was in, and Exits are the known exits for that room.
 
-**mmpkg.currentRoom** is a table similar to the above, but for the CURRENT room. However, both of these are ONLY changed when you change rooms, so you can't expect them to always be right.
+**mmpkg.currentRoom** is a table similar to the above, but for the CURRENT room. However, both of these are ONLY changed when you change rooms, so you can't expect them to always be right. Especially if you're using them in an event-driven function. The event may fire BEFORE these variables are set!
 
 They can be useful, however, if you want to do something in a room, but only if you just left another room, like if you're walking from, say east to west.. but you DONT want to do it if you enter the room from the other direction.
 
